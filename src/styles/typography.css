@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;700&display=swap');
+
+/* Minimalist typography */
+:root{
+  --base-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --heading-font: 'Montserrat', 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html, body{
+  font-family:var(--base-font);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-size:16px;
+  color:var(--text);
+}
+
+h1,h2,h3{font-family:var(--heading-font);margin:0 0 10px;color:var(--text);font-weight:600}
+
+h2{font-size:28px;letter-spacing:0.01em;text-align:center;margin-bottom:22px}
+
+/* Alternate section title style (different font/visual) */
+.section-title{font-family:var(--heading-font);font-weight:700;font-size:26px;letter-spacing:0.18em;text-transform:uppercase;color:var(--text);display:inline-block;padding:2px 6px;margin-bottom:12px;position:relative}
+
+.section-title::after{content:"";display:block;height:3px;width:56px;background:var(--accent);border-radius:3px;margin:8px auto 0;opacity:0.95}
+
+@media (max-width:720px){
+  .section-title{font-size:20px;letter-spacing:0.14em}
+  .section-title::after{width:40px}
+}
+
+/* Utility to center whole section content */
+.section-center{display:flex;flex-direction:column;align-items:center;text-align:center}
+
+/* Small helper for section subtitles */
+.section-sub{color:var(--muted);font-size:15px;margin-bottom:10px}
+
+/* Make paragraphs slightly narrower and centered when desired */
+.section-center p{max-width:760px}
+
+@media (max-width:720px){
+  h2{font-size:22px}
+  .section-center p{padding:0 14px}
+}

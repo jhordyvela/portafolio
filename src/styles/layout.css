@@ -1,0 +1,20 @@
+/* Layout styles moved from src/layouts/Layout.astro */
+:root{
+    --bg: #000000;
+    --text: #f5f5f5;
+    --muted: #9ca3af;
+    --accent: #2b6ef6;
+}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:var(--base-font);}
+.container{max-width:1000px;margin:0 auto;padding:0 20px}
+.site-header{position:sticky;top:0;background:transparent;padding:18px 0}
+.brand{font-weight:700;color:var(--text);text-decoration:none;font-size:20px}
+.nav{float:right}
+.nav a{color:var(--muted);margin-left:16px;text-decoration:none}
+.social{float:right;margin-left:12px;display:flex;gap:10px;align-items:center}
+.social a{color:var(--muted);display:inline-flex;align-items:center;justify-content:center;border-radius:6px;padding:4px}
+.social a:hover{color:var(--text);background:rgba(255,255,255,0.03)}
+main{padding:48px 0}
+.site-footer{padding:32px 0;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.04)}
+/* responsive */
+@media (max-width:720px){.nav{display:none}.container{padding:0 16px}}

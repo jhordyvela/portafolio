@@ -1,0 +1,24 @@
+.contact{padding:48px 0 36px;text-align:center}
+.contact h2{margin-bottom:8px;font-size:34px;font-family:var(--heading-font)}
+.contact .muted{max-width:760px;margin:0 auto 14px;color:var(--muted);line-height:1.6}
+
+.contact-cta{margin:14px 0}
+.btn-cta{display:inline-block;background:#fff;color:var(--bg);padding:10px 18px;border-radius:10px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(2,6,23,0.45);transition:transform .12s ease,box-shadow .12s ease}
+.btn-cta:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(2,6,23,0.5)}
+
+
+.contact-links{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;margin:16px 0}
+.contact-links p{margin:0;padding:0;font-size:15px;color:var(--muted)}
+.contact-links a{color:var(--accent);text-decoration:none;font-weight:600}
+.contact-links a:hover{text-decoration:underline}
+
+.contact-divider{width:85%;height:1px;background:rgba(255,255,255,0.04);border:none;margin:28px auto}
+
+.contact p.secondary{margin-top:18px;color:var(--muted);font-size:13px}
+
+/* Make links look like subtle pills on larger screens */
+@media (min-width:720px){
+	.contact-links{flex-direction:row;gap:18px}
+	.contact-links p{background:rgba(255,255,255,0.02);padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+}
+

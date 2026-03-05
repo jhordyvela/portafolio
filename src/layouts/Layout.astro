@@ -1,0 +1,68 @@
+---
+import "../styles/typography.css";
+import "../styles/topAnimation.css";
+import "../styles/layout.css";
+---
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Mi Portafolio</title>
+	</head>
+	<body>
+		<div id="top-anim" class="top-anim" aria-hidden="true">
+			<video autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
+				<source src="/videoanimado.mp4" type="video/mp4" />
+			</video>
+		</div>
+
+		<header class="site-header">
+			<div class="container">
+				<a class="brand" href="/">JHORDY</a>
+				<div class="social">
+					<a href="https://github.com/jhordyvela" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.95 3.2 9.14 7.64 10.62.56.1.76-.24.76-.54 0-.27-.01-1-.02-1.96-3.1.67-3.75-1.5-3.75-1.5-.5-1.28-1.22-1.62-1.22-1.62-.99-.68.08-.67.08-.67 1.09.08 1.66 1.12 1.66 1.12.97 1.66 2.54 1.18 3.16.9.1-.7.38-1.18.69-1.45-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.12 1.14a10.8 10.8 0 0 1 2.84-.38c.96.01 1.93.13 2.84.38 2.16-1.44 3.11-1.14 3.11-1.14.62 1.54.24 2.68.12 2.96.73.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.39.34.73 1.02.73 2.06 0 1.49-.01 2.69-.01 3.06 0 .3.2.64.77.53C19.3 20.88 22.5 16.69 22.5 11.74 22.5 5.48 17.52.5 11.25.5h.75z"/></svg>
+					</a>
+					<a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.25 8h4.5V24h-4.5V8zM8.25 8h4.32v2.16h.06c.6-1.14 2.06-2.34 4.24-2.34 4.54 0 5.38 2.98 5.38 6.84V24h-4.5v-7.08c0-1.68-.03-3.84-2.34-3.84-2.34 0-2.7 1.82-2.7 3.72V24h-4.5V8z"/></svg>
+					</a>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<slot />
+		</main>
+
+
+	</body>
+  
+	<script>
+		(function(){
+			const anim = document.getElementById('top-anim');
+			if(!anim) return;
+			const maxScroll = 420; // pixels to fully fade
+			let ticking = false;
+			function onScroll(){
+				if(!ticking){
+					window.requestAnimationFrame(()=>{
+						const y = window.scrollY || window.pageYOffset;
+						const o = Math.max(0, 1 - y / maxScroll);
+						anim.style.opacity = o;
+						ticking = false;
+					});
+					ticking = true;
+				}
+			}
+				// init: apply opacity based on current scroll position (handles reloads when page isn't at top)
+				onScroll();
+				window.addEventListener('scroll', onScroll, {passive:true});
+		})();
+	</script>
+  
+    
+</html>

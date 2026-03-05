@@ -1,0 +1,41 @@
+.skills{padding:28px 0;text-align:center}
+.skills h2{font-size:30px;margin-bottom:20px}
+.skill-groups{display:flex;flex-direction:column;gap:18px;align-items:center}
+.skill-group h3{font-size:18px;margin:0 0 8px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+
+/* smaller, colored pills */
+.pill{padding:6px 12px;border-radius:999px;color:var(--text);font-weight:600;border:1px solid rgba(255,255,255,0.06);cursor:default;font-size:14px;background:rgba(255,255,255,0.03)}
+.pill:hover{transform:translateY(-2px);opacity:0.98}
+
+/* flat subtle colors — minimal look */
+.pills .pill:nth-child(6n+1){background:rgba(99,102,241,0.14);color:#eaeaff}
+.pills .pill:nth-child(6n+2){background:rgba(6,182,212,0.08);color:#e8fbff}
+.pills .pill:nth-child(6n+3){background:rgba(249,115,22,0.08);color:#fff2e8}
+.pills .pill:nth-child(6n+4){background:rgba(99,102,241,0.10);color:#f0ecff}
+.pills .pill:nth-child(6n+5){background:rgba(16,185,129,0.08);color:#ecfff5}
+.pills .pill:nth-child(6n+6){background:rgba(168,85,247,0.08);color:#f7edff}
+
+/* Specific tech colors with good contrast on dark background */
+.pill.js{background:rgba(255,223,30,0.12);color:#ffd400;border-color:rgba(255,223,30,0.18)}
+.pill.ts{background:rgba(0,122,204,0.12);color:#66bfff;border-color:rgba(0,122,204,0.18)}
+.pill.html{background:rgba(227,79,38,0.12);color:#ff9a76;border-color:rgba(227,79,38,0.18)}
+.pill.css{background:rgba(38,77,228,0.12);color:#9fb5ff;border-color:rgba(38,77,228,0.18)}
+.pill.react{background:rgba(97,218,251,0.12);color:#bff5ff;border-color:rgba(97,218,251,0.18)}
+.pill.next{background:rgba(0,0,0,0.18);color:#ffffff;border-color:rgba(255,255,255,0.06)}
+.pill.astro{background:rgba(255,94,130,0.10);color:#ffdce3;border-color:rgba(255,94,130,0.18)}
+.pill.node{background:rgba(131,205,41,0.12);color:#d8f3a3;border-color:rgba(131,205,41,0.18)}
+.pill.express{background:rgba(255,255,255,0.04);color:#ffffff;border-color:rgba(255,255,255,0.06)}
+.pill.pg{background:rgba(51,103,145,0.12);color:#bcdff3;border-color:rgba(51,103,145,0.18)}
+.pill.mysql{background:rgba(0,117,143,0.12);color:#9feaf0;border-color:rgba(0,117,143,0.18)}
+.pill.git{background:rgba(243,79,41,0.12);color:#ffd8c8;border-color:rgba(243,79,41,0.18)}
+.pill.github{background:rgba(255,255,255,0.04);color:#ffffff;border-color:rgba(255,255,255,0.08)}
+.pill.postman{background:rgba(239,91,37,0.12);color:#ffd8c8;border-color:rgba(239,91,37,0.18)}
+.pill.wordpress{background:rgba(33,117,155,0.12);color:#cfeef8;border-color:rgba(33,117,155,0.18)}
+.pill.tailwind{background:rgba(56,178,172,0.12);color:#cff8f5;border-color:rgba(56,178,172,0.18)}
+.pill.bootstrap{background:rgba(121,82,179,0.12);color:#eedcff;border-color:rgba(121,82,179,0.18)}
+
+@media(max-width:720px){
+	.skill-groups{gap:14px}
+	.pill{font-size:13px;padding:6px 10px}
+}

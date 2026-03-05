@@ -1,0 +1,9 @@
+.hero{display:flex;justify-content:center;padding:56px 0;text-align:center}
+.hero-photo{width:180px;height:180px;border-radius:50%;object-fit:cover;border:6px solid rgba(255,255,255,0.06);box-shadow:0 10px 30px rgba(0,0,0,0.6);display:block;margin:0 auto 18px}
+.hero h1{font-size:32px;margin:8px 0}
+.hero h1 strong{display:block;font-size:40px}
+.hero-sub{color:var(--muted);max-width:680px;margin:8px auto}
+.hero-ctas{margin-top:18px;display:flex;gap:12px;justify-content:center}
+.btn{padding:10px 14px;border-radius:8px;text-decoration:none}
+.btn-outline{border:1px solid rgba(255,255,255,0.12);color:var(--text)}
+.btn-primary{background:linear-gradient(90deg,var(--accent),#8b5cf6);color:white}
